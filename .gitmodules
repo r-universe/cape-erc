@@ -1,5 +1,7 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
+	url = https://github.com/cape-erc/cape-erc.r-universe.dev
 	branch = HEAD
+[submodule "capenewsindex"]
+	path = capenewsindex
+	url = https://github.com/CAPE-ERC/capenewsindex-R
